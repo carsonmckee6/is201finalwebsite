@@ -1,0 +1,126 @@
+
+
+
+/* GENERAL PAGE STYLING */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f1f3f5;
+    color: #333;
+}
+
+/* MAIN RESUME CONTAINER */
+.resume-container {
+    max-width: 950px;
+    margin: 40px auto;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.resume-header {
+    background-color: #243447;
+    color: white;
+    padding: 40px;
+}
+
+.resume-header h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.resume-header h4 {
+    font-weight: 300;
+    color: #cbd5e1;
+}
+
+.contact-info {
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+/* RESUME BODY */
+.resume-body {
+    padding: 40px;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+    color: #243447;
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #243447;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+}
+
+.resume-section {
+    margin-bottom: 30px;
+}
+
+/* WORK EXPERIENCE */
+.job-title {
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.company {
+    color: #52677d;
+    font-weight: 500;
+}
+
+.date {
+    color: #777;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* SKILLS */
+.skill-badge {
+    background-color: #e9eef3;
+    color: #243447;
+    padding: 8px 12px;
+    margin: 4px;
+    display: inline-block;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+/* PRINT SETTINGS */
+@media print {
+
+    body {
+        background: white;
+    }
+
+    .resume-container {
+        margin: 0;
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .resume-header, .skill-badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+
+    .resume-header,
+    .resume-body {
+        padding: 25px;
+    }
+
+    .resume-header h1 {
+        font-size: 1.8rem;
+    }
+
+}
